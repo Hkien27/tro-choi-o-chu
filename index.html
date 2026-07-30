@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trò chơi ô chữ 10 câu hỏi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="game-board" aria-label="Bảng ô chữ">
+      <div class="title-row">
+        <div>
+          <p class="eyebrow">Trò chơi ô chữ</p>
+          <h1>Giải mã từ khóa</h1>
+        </div>
+        <div class="score" id="score">0/10</div>
+      </div>
+
+      <div class="star" aria-hidden="true">★</div>
+      <div class="crossword" id="crossword"></div>
+
+      <div class="answer-strip">
+        <span>Từ khóa:</span>
+        <strong id="keywordPreview">???? ????</strong>
+      </div>
+    </section>
+
+    <aside class="question-panel">
+      <div class="panel-head">
+        <h2>Chọn câu hỏi</h2>
+        <button id="resetBtn" type="button">Làm lại</button>
+      </div>
+
+      <div class="current-question" id="currentQuestion">
+        Nhấn vào một số câu hỏi để bắt đầu trả lời.
+      </div>
+
+      <div class="question-list" id="questions" aria-label="Danh sách câu hỏi"></div>
+
+      <div class="keyword-guess">
+        <label for="keywordGuess">Đoán ô đặc biệt</label>
+        <div class="guess-row">
+          <input id="keywordGuess" type="text" autocomplete="off" placeholder="Nhập từ khóa">
+          <button id="guessBtn" type="button">Đoán</button>
+        </div>
+      </div>
+
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
